@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/LogoExtended.png" alt="kanaOS_logo" width="300" />
+  <img src="./static/LogoExtended.png" alt="kanaOS_logo" width="300" />
   <p><strong>The official website for kanaOS — a lightweight and minimalist dashboard for self-hosted infrastructure monitoring.</strong></p>
 
   <p>
@@ -15,14 +15,11 @@
     <a href="https://github.com/RevanandaXD/kanaOS/commits/main">
       <img src="https://img.shields.io/github/commit-activity/t/RevanandaXD/kanaOS?label=commits&style=for-the-badge" alt="Commit Activity" />
     </a>
-    <a href="./LICENSE">
-      <img src="https://img.shields.io/github/license/RevanandaXD/kanaOS?style=for-the-badge" alt="License" />
-    </a>
   </p>
 
   <p>
-    <img src="./public/Light-mode.png" alt="kanaOS light mode" width="48%" />
-    <img src="./public/Dark-mode.png" alt="kanaOS dark mode" width="48%" />
+    <img src="./static/Light-mode.png" alt="kanaOS light mode" width="48%" />
+    <img src="./static/Dark-mode.png" alt="kanaOS dark mode" width="48%" />
   </p>
 </div>
 
@@ -35,8 +32,7 @@ This repository contains the source code for the official kanaOS website, servin
 ## Preview
 
 <p align="center">
-  <img src="./public/Light-mode.png" alt="kanaOS Light Mode" width="48%" />
-  <img src="./public/Dark-mode.png" alt="kanaOS Dark Mode" width="48%" />
+  <img src="./static/Landing.png" alt="kanaOS Website" width="90%" />
 </p>
 
 ## Features
