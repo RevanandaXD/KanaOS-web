@@ -30,14 +30,14 @@
 <header class="fixed inset-x-0 top-0 z-50">
 	<div class="mx-auto max-w-6xl px-4 pt-3 sm:pt-4">
 		<div
-			class="flex items-center justify-between gap-3 rounded-full border px-7 py-2 transition-all duration-300 {scrolled
+			class="flex items-center justify-between gap-3 rounded-full border px-4 py-2 transition-all duration-300 sm:px-7 {scrolled
 				? 'border-white/10 bg-ink-900/80 shadow-[0_18px_50px_-22px_rgba(0,0,0,0.95)] backdrop-blur-xl'
 				: 'border-white/6 bg-ink-900/40 backdrop-blur-md'}"
 		>
 			<div class="flex items-center gap-5">
 				<Logo />
 
-			<nav class="hidden items-center gap-0.5 md:flex" aria-label="Primary">
+			<nav class="hidden items-center gap-0.5 lg:flex" aria-label="Primary">
 				{#each navLinks as link (link.href)}
 					<a
 						href={link.href}
@@ -79,7 +79,7 @@
 					aria-label={open ? 'Close menu' : 'Open menu'}
 					aria-expanded={open}
 					aria-controls="mobile-menu"
-					class="inline-flex h-9 w-9 items-center justify-center rounded-full text-mist-200 transition-colors hover:bg-white/6 md:hidden"
+					class="inline-flex h-9 w-9 items-center justify-center rounded-full text-mist-200 transition-colors hover:bg-white/6 lg:hidden"
 				>
 					<Icon name={open ? 'close' : 'menu'} size={19} />
 				</button>
@@ -90,7 +90,7 @@
 			<div
 				id="mobile-menu"
 				transition:fly={{ y: -8, duration: 180 }}
-				class="mt-2 overflow-hidden rounded-3xl border border-white/10 bg-ink-900/90 p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.95)] backdrop-blur-xl md:hidden"
+				class="mt-2 overflow-hidden rounded-3xl border border-white/10 bg-ink-900/90 p-2 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.95)] backdrop-blur-xl lg:hidden"
 			>
 				<nav class="flex flex-col" aria-label="Mobile">
 					{#each navLinks as link (link.href)}

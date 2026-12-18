@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Icon from '../ui/Icon.svelte';
-	import { GITHUB_URL } from '#lib/data/site';
-	import { reveal } from '#lib/actions/reveal';
+	import { GITHUB_URL } from '#lib/data/site.ts';
+	import { reveal } from '#lib/actions/reveal.ts';
 </script>
 
 <section class="relative py-24 sm:py-32">
@@ -23,13 +23,6 @@
 				></div>
 			</div>
 
-			<span
-				class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 font-mono text-[10px] tracking-[0.2em] text-lav-300 uppercase"
-			>
-				<span class="h-1 w-1 rounded-full bg-lav-400"></span>
-				Open source · GPL-3.0
-			</span>
-
 			<h2
 				class="font-display mx-auto mt-6 max-w-2xl text-4xl font-semibold tracking-tight text-balance text-mist-100 sm:text-5xl"
 			>
@@ -47,11 +40,6 @@
 					class="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-lav-200 via-lav-300 to-lav-200 px-6 py-3 text-sm font-semibold text-ink-950 shadow-[0_18px_45px_-14px_rgba(168,174,255,0.8)] transition hover:-translate-y-0.5 hover:shadow-[0_24px_55px_-16px_rgba(168,174,255,0.95)] sm:w-auto"
 				>
 					Deploy kanaOS
-					<Icon
-						name="arrow-right"
-						size={16}
-						class="transition-transform group-hover:translate-x-0.5"
-					/>
 				</a>
 				<a
 					href={GITHUB_URL}
@@ -63,10 +51,6 @@
 					Star on GitHub
 				</a>
 			</div>
-
-			<p class="mt-7 font-mono text-[11px] text-mist-500">
-				docker compose up -d · no telemetry · GPL-3.0
-			</p>
 		</div>
 	</div>
 </section>

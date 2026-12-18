@@ -6,6 +6,7 @@
 	import Showcase from '#lib/components/content/Showcase.svelte';
 	import QuickStart from '#lib/components/content/QuickStart.svelte';
 	import CTA from '#lib/components/content/CTA.svelte';
+	import ScrollProgress from '#lib/components/ui/ScrollProgress.svelte';
 </script>
 
 <a
@@ -15,6 +16,7 @@
 	Skip to content
 </a>
 
+<ScrollProgress />
 <Navbar />
 
 <main id="main">

@@ -88,7 +88,7 @@
 				</div>
 			</div>
 
-			<div use:reveal={{ delay: 100 }} class="relative lg:sticky lg:top-24">
+			<div use:reveal={{ delay: 100 }} class="relative min-w-0 lg:sticky lg:top-24">
 				<div class="absolute -inset-4 -z-10 rounded-[2.5rem] bg-lav-500/10 blur-2xl"></div>
 
 				<div

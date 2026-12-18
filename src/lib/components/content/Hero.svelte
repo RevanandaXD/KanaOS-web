@@ -3,13 +3,12 @@
 	import wallpaper from '#lib/assets/navbar-wallpaper.webp';
 	import Icon from '../ui/Icon.svelte';
 	import Gauge from '../ui/Gauge.svelte';
-	import { demoContainers, heroMeta } from '#lib/data/site.ts';
+	import { demoContainers } from '#lib/data/site.ts';
 
 	const featured = demoContainers.slice(0, 3);
 </script>
 
 <section class="relative overflow-hidden pb-20 pt-32 sm:pb-28 sm:pt-40">
-	<!-- Ambient background -->
 	<div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
 		<div
 			class="absolute inset-0"
@@ -20,7 +19,7 @@
 		></div>
 
 		<div
-			class="absolute inset-x-0 top-[42%] h-[520px] opacity-[0.12] blur-3xl"
+			class="absolute inset-x-0 top-[42%] h-130 opacity-[0.12] blur-3xl"
 			style={`background-image: url(${wallpaper}); background-size: cover; background-position: center; -webkit-mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000, transparent 75%); mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000, transparent 75%);`}
 		></div>
 
@@ -35,7 +34,7 @@
 
 	<div class="mx-auto max-w-4xl px-4 text-center">
 		<h1
-			class="animate-rise font-display mt-7 text-5xl font-semibold leading-[1.02] tracking-tight text-balance text-mist-100 sm:text-6xl lg:text-7xl"
+			class="animate-rise font-display mt-7 text-4xl font-semibold leading-[1.02] tracking-tight text-balance text-mist-100 sm:text-5xl md:text-6xl lg:text-7xl"
 			style="animation-delay: 80ms"
 		>
 			Your homelab,<br class="hidden sm:block" />
@@ -59,11 +58,6 @@
 				class="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-linear-to-r from-lav-200 via-lav-300 to-lav-200 px-6 py-3 text-sm font-semibold text-ink-950 shadow-[0_18px_45px_-14px_rgba(168,174,255,0.8)] transition hover:-translate-y-0.5 hover:shadow-[0_24px_55px_-16px_rgba(168,174,255,0.95)] sm:w-auto"
 			>
 				Deploy in one command
-				<Icon
-					name="arrow-right"
-					size={16}
-					class="transition-transform group-hover:translate-x-0.5"
-				/>
 			</a>
 			<a
 				href="#showcase"
@@ -73,18 +67,6 @@
 				Explore the dashboard
 			</a>
 		</div>
-
-		<ul
-			class="animate-rise mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2.5 text-xs text-mist-500"
-			style="animation-delay: 320ms"
-		>
-			{#each heroMeta as item (item)}
-				<li class="inline-flex items-center gap-1.5">
-					<Icon name="check" size={13} class="text-lav-400" />
-					{item}
-				</li>
-			{/each}
-		</ul>
 	</div>
 
 	<!-- Dashboard preview -->

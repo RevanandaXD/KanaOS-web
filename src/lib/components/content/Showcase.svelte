@@ -1,5 +1,6 @@
 <script lang="ts">
-	import { fade } from 'svelte/transition';
+	import { cubicOut } from 'svelte/easing';
+	import { fade, fly } from 'svelte/transition';
 	import dark from '#lib/assets/dark-dashboard.webp';
 	import light from '#lib/assets/light-dashboard.webp';
 	import monitoring from '#lib/assets/navbar-resource.webp';
@@ -93,15 +94,18 @@
 				</div>
 
 				<div class="p-2 sm:p-3">
-					<div class="relative overflow-hidden rounded-2xl border border-white/[0.06] bg-ink-900">
+					<div
+						class="relative overflow-hidden rounded-2xl border border-white/[0.06] bg-ink-900 aspect-[1919/922]"
+					>
 						{#key theme}
 							<img
 								src={screenshot}
 								alt="The kanaOS dashboard preview in {theme} mode"
-								class="block w-full"
+								class="absolute inset-0 h-full w-full object-cover"
 								width="1919"
 								height="922"
-								transition:fade={{ duration: 240 }}
+								in:fly={{ y: 10, duration: 360, delay: 70, easing: cubicOut, opacity: 0 }}
+								out:fade={{ duration: 200, easing: cubicOut }}
 							/>
 						{/key}
 					</div>
